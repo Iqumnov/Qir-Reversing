@@ -5,7 +5,7 @@ authors:
     given-names: "Matvei Dmitrievich"
     orcid: "https://orcid.org/0009-0001-7924-1522"
     email: "matvei@iqumnov.com"
-    affiliation: "Moscow Polytechnic University"
+    affiliation: "Independent Researcher"
 title: "QIR Reversing: LLVM Quantum Intermediate Representation Disassembler, Algebraic Deobfuscator, and Formal Verifier"
 version: 1.0.0
 doi: "10.5281/zenodo.24528097"
