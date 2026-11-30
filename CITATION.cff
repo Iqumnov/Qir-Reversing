@@ -9,7 +9,7 @@ authors:
 title: "QIR Reversing: LLVM Quantum Intermediate Representation Disassembler, Algebraic Deobfuscator, and Formal Verifier"
 version: 1.0.0
 doi: "10.5281/zenodo.24528097"
-date-released: 2026-11-25
+date-released: 2026-12-01
 url: "https://github.com/Iqumnov/Qir-Reversing"
 license: Apache-2.0
 
